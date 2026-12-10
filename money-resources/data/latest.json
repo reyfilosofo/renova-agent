@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "system": "MONEY Ω",
   "rail": "RESOURCE",
-  "generated_at_utc": "2026-12-10T02:59:17.619622Z",
+  "generated_at_utc": "2026-12-10T22:38:45.944083Z",
   "mode": "READ_ONLY",
   "verified_income_usd": null,
   "income_status": "NO VERIFIED RECEIPTS",
@@ -16,15 +16,15 @@
       "title": "Zealy public program catalogue",
       "official_url": "https://zealy.io/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:16.491509Z",
+      "last_verified_at_utc": "2026-12-10T22:38:44.500275Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://zealy.io/",
-          "observed_at_utc": "2026-12-10T02:59:16.491509Z",
-          "content_sha256": "b5a9c7c1f03c7444e34af8af4c8050cdd14fd97728a69efb22c4a1d40fefe980",
+          "observed_at_utc": "2026-12-10T22:38:44.500275Z",
+          "content_sha256": "1c2def7c6bb901c5de367c785007f750d44dab6cbf7bd16dca08c0d9ccf66bbb",
           "http_status": 200
         }
       ],
@@ -71,15 +71,15 @@
       "title": "Share your opinions, get paid. It's that easy.",
       "official_url": "https://www.userinterviews.com/hello",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:15.862154Z",
+      "last_verified_at_utc": "2026-12-10T22:38:44.010405Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://www.userinterviews.com/hello",
-          "observed_at_utc": "2026-12-10T02:59:15.862154Z",
-          "content_sha256": "d88a5a87c5f03618d439db490febb0bd60969c4c37a5cc9e7610e940cde91180",
+          "observed_at_utc": "2026-12-10T22:38:44.010405Z",
+          "content_sha256": "166ea77567a9e5c3207c354062bfdd27ca5b7d34eeaa18c186679d9611225cd7",
           "http_status": 200
         }
       ],
@@ -126,14 +126,14 @@
       "title": "Join the human network. Get paid for being you.",
       "official_url": "https://www.respondent.io/become-a-participant",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:15.585673Z",
+      "last_verified_at_utc": "2026-12-10T22:38:43.434716Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://www.respondent.io/become-a-participant",
-          "observed_at_utc": "2026-12-10T02:59:15.585673Z",
+          "observed_at_utc": "2026-12-10T22:38:43.434716Z",
           "content_sha256": "47b72157a7c218d4b7aa97b688e38606f25749b1871fea224da61edadb16652d",
           "http_status": 200
         }
@@ -181,14 +181,14 @@
       "title": "Get paid for online surveys and research studies",
       "official_url": "https://www.prolific.com/participants",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:15.370029Z",
+      "last_verified_at_utc": "2026-12-10T22:38:43.169029Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://www.prolific.com/participants",
-          "observed_at_utc": "2026-12-10T02:59:15.370029Z",
+          "observed_at_utc": "2026-12-10T22:38:43.169029Z",
           "content_sha256": "427b0957c1527cb25479a84d37a8c0244b3379aa07f708694677ef8087889cfc",
           "http_status": 200
         }
@@ -236,24 +236,24 @@
       "title": "SSV Network",
       "official_url": "https://immunefi.com/bug-bounty/ssvnetwork/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:06.067284Z",
+      "last_verified_at_utc": "2026-12-10T22:38:33.967001Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/ssvnetwork/information/",
-          "observed_at_utc": "2026-12-10T02:59:06.067284Z",
-          "content_sha256": "d50412a63161097904bd008490a7b3b5da19009987802bde4058f1c327e0a013",
+          "observed_at_utc": "2026-12-10T22:38:33.967001Z",
+          "content_sha256": "ff5aa86279f97a450cd2fee0e31b7c6faa19dd8fd00b4e333e122b2233293548",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 250000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:06.067284Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:33.967001Z",
       "programme_launch_at_utc": "2023-09-11T16:00:00Z",
       "programme_updated_at_utc": "2026-11-24T12:59:40.456000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:06.067284Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:33.967001Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -290,24 +290,24 @@
       "title": "Cosmos",
       "official_url": "https://immunefi.com/bug-bounty/cosmos/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:07.018750Z",
+      "last_verified_at_utc": "2026-12-10T22:38:34.802342Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/cosmos/information/",
-          "observed_at_utc": "2026-12-10T02:59:07.018750Z",
-          "content_sha256": "878cfd19ced0357b13f68f985a88c807b234291ac17878f0effa5625e681109e",
+          "observed_at_utc": "2026-12-10T22:38:34.802342Z",
+          "content_sha256": "434889059157b42d4052e6bac744fdce63a634fecc16d0a80e7fd49373675ba9",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 50000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:07.018750Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:34.802342Z",
       "programme_launch_at_utc": "2026-06-22T21:39:00Z",
       "programme_updated_at_utc": "2026-11-30T20:00:54.115000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:07.018750Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:34.802342Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -344,24 +344,24 @@
       "title": "Lombard Finance",
       "official_url": "https://immunefi.com/bug-bounty/lombard-finance/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:09.179886Z",
+      "last_verified_at_utc": "2026-12-10T22:38:36.923119Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/lombard-finance/information/",
-          "observed_at_utc": "2026-12-10T02:59:09.179886Z",
-          "content_sha256": "dd51f52240cafd4164c291717518bea2e997ba43d172fde1c2550d28107511a0",
+          "observed_at_utc": "2026-12-10T22:38:36.923119Z",
+          "content_sha256": "da31ad67ab4250da4a0428fec6bbbb89287533bbc772f85f5ef46d801dfaf9d6",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 500000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:09.179886Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:36.923119Z",
       "programme_launch_at_utc": "2024-09-04T00:00:00Z",
       "programme_updated_at_utc": "2026-11-24T12:07:13.801000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:09.179886Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:36.923119Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -398,24 +398,24 @@
       "title": "ENS",
       "official_url": "https://immunefi.com/bug-bounty/ens/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:08.066540Z",
+      "last_verified_at_utc": "2026-12-10T22:38:35.924982Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/ens/information/",
-          "observed_at_utc": "2026-12-10T02:59:08.066540Z",
-          "content_sha256": "f1f7c1eba9f2b3c04d5b78f85e9a1f614be706ea3317b37a8fe3df82dacc6e44",
+          "observed_at_utc": "2026-12-10T22:38:35.924982Z",
+          "content_sha256": "0f0577fd9b969d16250a2e1fe1f435060f76851e49e5951657b3fe9779e99c74",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 250000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:08.066540Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:35.924982Z",
       "programme_launch_at_utc": "2024-05-10T03:11:00Z",
       "programme_updated_at_utc": "2026-12-09T11:38:10.428000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:08.066540Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:35.924982Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -452,24 +452,24 @@
       "title": "The Graph",
       "official_url": "https://immunefi.com/bug-bounty/thegraph/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:11.142096Z",
+      "last_verified_at_utc": "2026-12-10T22:38:38.823637Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/thegraph/information/",
-          "observed_at_utc": "2026-12-10T02:59:11.142096Z",
-          "content_sha256": "7f95b0562046d8bdcb58962acb8368c9b6c8f673be35612ac37bbdff955c351e",
+          "observed_at_utc": "2026-12-10T22:38:38.823637Z",
+          "content_sha256": "5421f3f33a3e2c0e173ea878a951d375a3c2770a395642e5ca24d4c3d6834df4",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 50000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:11.142096Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:38.823637Z",
       "programme_launch_at_utc": "2021-08-04T17:00:00Z",
       "programme_updated_at_utc": "2026-12-08T13:52:01.052000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:11.142096Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:38.823637Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -506,24 +506,24 @@
       "title": "DeXe Protocol",
       "official_url": "https://immunefi.com/bug-bounty/dexeprotocol/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:13.996216Z",
+      "last_verified_at_utc": "2026-12-10T22:38:41.868679Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/dexeprotocol/information/",
-          "observed_at_utc": "2026-12-10T02:59:13.996216Z",
-          "content_sha256": "827ac38c8985199aa9d9622a95f67cec68a0d485e3f33bd8f316be5a478e1223",
+          "observed_at_utc": "2026-12-10T22:38:41.868679Z",
+          "content_sha256": "23b66f1820a71f13622c4806c9a95a680078337995e90abed1837543aba96590",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 500000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:13.996216Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:41.868679Z",
       "programme_launch_at_utc": "2024-01-23T20:00:00Z",
       "programme_updated_at_utc": "2026-11-27T17:23:34.130000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:13.996216Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:41.868679Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -560,24 +560,24 @@
       "title": "Ethena",
       "official_url": "https://immunefi.com/bug-bounty/ethena/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:12.012034Z",
+      "last_verified_at_utc": "2026-12-10T22:38:39.886877Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/ethena/information/",
-          "observed_at_utc": "2026-12-10T02:59:12.012034Z",
-          "content_sha256": "45a1bb9552bc22cd087b15b07a089f371c8aa3674a0936d2541f8c98f3532662",
+          "observed_at_utc": "2026-12-10T22:38:39.886877Z",
+          "content_sha256": "752fb1c40f9cc8d82c709e602b69efb0c84e2d1d49c044262d18362b14479293",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 3000000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:12.012034Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:39.886877Z",
       "programme_launch_at_utc": "2024-04-04T16:46:29Z",
       "programme_updated_at_utc": "2026-11-24T12:35:45.827000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:12.012034Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:39.886877Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -614,24 +614,24 @@
       "title": "Immunefi",
       "official_url": "https://immunefi.com/bug-bounty/immunefi/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:13.072406Z",
+      "last_verified_at_utc": "2026-12-10T22:38:40.829662Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/immunefi/information/",
-          "observed_at_utc": "2026-12-10T02:59:13.072406Z",
-          "content_sha256": "b2da8f56066933006e643250b839f5f64054885c4d354b2e20a14758388d9c5d",
+          "observed_at_utc": "2026-12-10T22:38:40.829662Z",
+          "content_sha256": "f09737f60fb3b0dfd870cdb3c427604c0837744859f3f0594dbb3a82720f2975",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 50000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:13.072406Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:40.829662Z",
       "programme_launch_at_utc": "2020-12-02T05:00:00Z",
       "programme_updated_at_utc": "2026-11-30T13:53:50.019000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:13.072406Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:40.829662Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -668,24 +668,24 @@
       "title": "StackingDAO",
       "official_url": "https://immunefi.com/bug-bounty/stackingdao/information/",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:15.057963Z",
+      "last_verified_at_utc": "2026-12-10T22:38:42.888259Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://immunefi.com/bug-bounty/stackingdao/information/",
-          "observed_at_utc": "2026-12-10T02:59:15.057963Z",
-          "content_sha256": "0e6795839038d8018d554d4c3048c1609b7efffd1ec52e61c8b214721c7442ed",
+          "observed_at_utc": "2026-12-10T22:38:42.888259Z",
+          "content_sha256": "9eca63c760559f88cb1110b84cc72390acdad4315c1a1d1f94aa7bf1876772d1",
           "http_status": 200
         }
       ],
       "evidence_freshness": "FRESH",
       "advertised_max_reward_usd": 100000.0,
-      "detail_verified_at_utc": "2026-12-10T02:59:15.057963Z",
+      "detail_verified_at_utc": "2026-12-10T22:38:42.888259Z",
       "programme_launch_at_utc": "2024-02-04T20:00:00Z",
       "programme_updated_at_utc": "2026-09-02T17:45:09.307000Z",
-      "availability_checked_at_utc": "2026-12-10T02:59:15.057963Z",
+      "availability_checked_at_utc": "2026-12-10T22:38:42.888259Z",
       "verification_scope": "PUBLIC_PROGRAM_TERMS_ONLY",
       "detail_status": "ACTIVE",
       "availability_status": "ACTIVE",
@@ -722,14 +722,14 @@
       "title": "Galxe Quest public program catalogue",
       "official_url": "https://app.galxe.com/quest/explore/all",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:03.506007Z",
+      "last_verified_at_utc": "2026-12-10T22:38:31.314908Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://app.galxe.com/quest/explore/all",
-          "observed_at_utc": "2026-12-10T02:59:03.506007Z",
+          "observed_at_utc": "2026-12-10T22:38:31.314908Z",
           "content_sha256": "bf826d186f44466e3b5b180a608994adc72b20f4efa7fccb00ca5a198018f323",
           "http_status": 200
         }
@@ -777,14 +777,14 @@
       "title": "Code4rena audits public program catalogue",
       "official_url": "https://code4rena.com/audits",
       "deadline_utc": null,
-      "last_verified_at_utc": "2026-12-10T02:59:02.366209Z",
+      "last_verified_at_utc": "2026-12-10T22:38:31.026022Z",
       "classification": "WATCH",
       "ev_status": "DATA INSUFFICIENT",
       "discovery_only": true,
       "source_evidence": [
         {
           "url": "https://code4rena.com/audits",
-          "observed_at_utc": "2026-12-10T02:59:02.366209Z",
+          "observed_at_utc": "2026-12-10T22:38:31.026022Z",
           "content_sha256": "36d71174a8dafe537feab2c7770a835f0f8a20e8b881f161618fdda84d7ea513",
           "http_status": 200
         }
@@ -1004,7 +1004,7 @@
       "provider": "code4rena",
       "url": "https://code4rena.com/audits",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:02.390841Z",
+      "last_scan_at_utc": "2026-12-10T22:38:31.049080Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1013,7 +1013,7 @@
       "provider": "code4rena",
       "url": "https://code4rena.com/bounties",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:03.042790Z",
+      "last_scan_at_utc": "2026-12-10T22:38:29.761204Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS UNAVAILABLE"
     },
@@ -1022,7 +1022,7 @@
       "provider": "galxe",
       "url": "https://app.galxe.com/quest/explore/all",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:03.510019Z",
+      "last_scan_at_utc": "2026-12-10T22:38:31.318861Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1031,7 +1031,7 @@
       "provider": "github",
       "url": "https://api.github.com/repos/algora-io/algora/issues?state=open&labels=bounty&per_page=30",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:03.745925Z",
+      "last_scan_at_utc": "2026-12-10T22:38:31.476307Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1040,7 +1040,7 @@
       "provider": "github",
       "url": "https://api.github.com/repos/reyfilosofo/renova-agent/issues?state=open&labels=bounty&per_page=30",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:04.671642Z",
+      "last_scan_at_utc": "2026-12-10T22:38:32.469633Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1049,7 +1049,7 @@
       "provider": "immunefi",
       "url": "https://immunefi.com/bug-bounty/",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:15.074527Z",
+      "last_scan_at_utc": "2026-12-10T22:38:42.905007Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1058,7 +1058,7 @@
       "provider": "prolific",
       "url": "https://www.prolific.com/participants",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:15.377240Z",
+      "last_scan_at_utc": "2026-12-10T22:38:43.176171Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1067,7 +1067,7 @@
       "provider": "respondent",
       "url": "https://www.respondent.io/become-a-participant",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:15.621575Z",
+      "last_scan_at_utc": "2026-12-10T22:38:43.475456Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1076,7 +1076,7 @@
       "provider": "userinterviews",
       "url": "https://www.userinterviews.com/hello",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:15.866628Z",
+      "last_scan_at_utc": "2026-12-10T22:38:44.015125Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     },
@@ -1085,7 +1085,7 @@
       "provider": "zealy",
       "url": "https://zealy.io/",
       "enabled": true,
-      "last_scan_at_utc": "2026-12-10T02:59:16.495958Z",
+      "last_scan_at_utc": "2026-12-10T22:38:44.504686Z",
       "observation_freshness": "FRESH",
       "last_status": "ACCESS VERIFIED"
     }
