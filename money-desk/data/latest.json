@@ -3,126 +3,126 @@
   "system": "MONEY Ω",
   "mode": "PAPER",
   "state": "COLLECTED",
-  "generated_at_utc": "2026-12-16T19:31:07.538762Z",
+  "generated_at_utc": "2026-12-17T01:00:04.380470Z",
   "observations": [
     {
-      "ask": "43517.57",
+      "ask": "44312.2",
       "asset": "BTC",
-      "bid": "43517.56",
+      "bid": "44312.19",
       "bid_ask_timestamp_verified": false,
-      "body_sha256": "d562c1f003368b749c416432f3a16b14890416e82ee9cf08a0455ea3f3ac8911",
-      "last_trade_at_utc": "2026-12-16T19:31:00.944783Z",
-      "last_trade_price": "43517.56",
+      "body_sha256": "aa2780a18bb67c0f1c62b82fafbab90aadfc475cd7c8d4f132262c84e8977a87",
+      "last_trade_at_utc": "2026-12-17T00:59:58.578409Z",
+      "last_trade_price": "44312.19",
       "mode": "PAPER",
-      "price": "43517.56",
+      "price": "44312.19",
       "product": "BTC-USD",
-      "quote_at_utc": "2026-12-16T19:31:00.944783Z",
+      "quote_at_utc": "2026-12-17T00:59:58.578409Z",
       "quote_currency": "USD",
-      "received_at_utc": "2026-12-16T19:31:02.225759Z",
+      "received_at_utc": "2026-12-17T00:59:59.232884Z",
       "source": "COINBASE_EXCHANGE",
       "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
       "status": "OBSERVED",
-      "tick_age_seconds": 6.594,
+      "tick_age_seconds": 5.802,
       "timestamp_scope": "LAST_TRADE_ONLY"
     },
     {
-      "ask": "1344.25",
+      "ask": "1368.57",
       "asset": "ETH",
-      "bid": "1344.04",
+      "bid": "1368.56",
       "bid_ask_timestamp_verified": false,
-      "body_sha256": "99c0ffdb40de3080d97da07b5ce40847414362d7b05afb7c93f01bc6c151c73d",
-      "last_trade_at_utc": "2026-12-16T19:31:01.744548Z",
-      "last_trade_price": "1343.97",
+      "body_sha256": "74db1375fef59094f204868677555b36587f738b227e560abe0564f3d18284c7",
+      "last_trade_at_utc": "2026-12-17T00:59:59.763473Z",
+      "last_trade_price": "1368.52",
       "mode": "PAPER",
-      "price": "1343.97",
+      "price": "1368.52",
       "product": "ETH-USD",
-      "quote_at_utc": "2026-12-16T19:31:01.744548Z",
+      "quote_at_utc": "2026-12-17T00:59:59.763473Z",
       "quote_currency": "USD",
-      "received_at_utc": "2026-12-16T19:31:03.285846Z",
+      "received_at_utc": "2026-12-17T01:00:00.262875Z",
       "source": "COINBASE_EXCHANGE",
       "source_url": "https://api.exchange.coinbase.com/products/ETH-USD/ticker",
       "status": "OBSERVED",
-      "tick_age_seconds": 5.794,
+      "tick_age_seconds": 4.617,
       "timestamp_scope": "LAST_TRADE_ONLY"
     },
     {
-      "ask": "53.79",
+      "ask": "54.39",
       "asset": "SOL",
-      "bid": "53.78",
+      "bid": "54.37",
       "bid_ask_timestamp_verified": false,
-      "body_sha256": "7f2b506ac131f8d184a22722ef4f978d7fb0566915d56071db70c9456cfd8554",
-      "last_trade_at_utc": "2026-12-16T19:31:02.089342Z",
-      "last_trade_price": "53.81",
+      "body_sha256": "339668bbe0a11e4fcf8b32df494bf3a71ada2defb6ead2953fede8ba23989c9d",
+      "last_trade_at_utc": "2026-12-17T00:59:59.947783Z",
+      "last_trade_price": "54.38",
       "mode": "PAPER",
-      "price": "53.81",
+      "price": "54.38",
       "product": "SOL-USD",
-      "quote_at_utc": "2026-12-16T19:31:02.089342Z",
+      "quote_at_utc": "2026-12-17T00:59:59.947783Z",
       "quote_currency": "USD",
-      "received_at_utc": "2026-12-16T19:31:04.327379Z",
+      "received_at_utc": "2026-12-17T01:00:01.288580Z",
       "source": "COINBASE_EXCHANGE",
       "source_url": "https://api.exchange.coinbase.com/products/SOL-USD/ticker",
       "status": "OBSERVED",
-      "tick_age_seconds": 5.449,
+      "tick_age_seconds": 4.433,
       "timestamp_scope": "LAST_TRADE_ONLY"
     },
     {
-      "ask": "0.04349",
+      "ask": "0.04421",
       "asset": "DOGE",
-      "bid": "0.04347",
+      "bid": "0.04418",
       "bid_ask_timestamp_verified": false,
-      "body_sha256": "07843b9672ec79feaaa825d86a6e41b53a6c1c5817fb773d9f489f1645e92253",
-      "last_trade_at_utc": "2026-12-16T19:30:46.883622Z",
-      "last_trade_price": "0.04348",
+      "body_sha256": "d95ca860331ccef58ddd9df61b83d910b3ae95d6121e40d07ab49ba69358b48a",
+      "last_trade_at_utc": "2026-12-17T00:59:57.125955Z",
+      "last_trade_price": "0.04418",
       "mode": "PAPER",
-      "price": "0.04348",
+      "price": "0.04418",
       "product": "DOGE-USD",
-      "quote_at_utc": "2026-12-16T19:30:46.883622Z",
+      "quote_at_utc": "2026-12-17T00:59:57.125955Z",
       "quote_currency": "USD",
-      "received_at_utc": "2026-12-16T19:31:05.396410Z",
+      "received_at_utc": "2026-12-17T01:00:02.312685Z",
       "source": "COINBASE_EXCHANGE",
       "source_url": "https://api.exchange.coinbase.com/products/DOGE-USD/ticker",
       "status": "OBSERVED",
-      "tick_age_seconds": 20.655,
+      "tick_age_seconds": 7.255,
       "timestamp_scope": "LAST_TRADE_ONLY"
     },
     {
-      "ask": "0.7282",
+      "ask": "0.7333",
       "asset": "XRP",
-      "bid": "0.7281",
+      "bid": "0.7332",
       "bid_ask_timestamp_verified": false,
-      "body_sha256": "5071fc58b41c79713c0ce0ee66f0a6623fa78a44b6e9b0b19a43c3dcea14d067",
-      "last_trade_at_utc": "2026-12-16T19:31:05.564876Z",
-      "last_trade_price": "0.7282",
+      "body_sha256": "4954f0e6ddae1962755cec607fc9df3fcd713d6c3604c525af0e76b95468c89f",
+      "last_trade_at_utc": "2026-12-17T01:00:02.482984Z",
+      "last_trade_price": "0.7334",
       "mode": "PAPER",
-      "price": "0.7282",
+      "price": "0.7334",
       "product": "XRP-USD",
-      "quote_at_utc": "2026-12-16T19:31:05.564876Z",
+      "quote_at_utc": "2026-12-17T01:00:02.482984Z",
       "quote_currency": "USD",
-      "received_at_utc": "2026-12-16T19:31:06.448667Z",
+      "received_at_utc": "2026-12-17T01:00:03.351068Z",
       "source": "COINBASE_EXCHANGE",
       "source_url": "https://api.exchange.coinbase.com/products/XRP-USD/ticker",
       "status": "OBSERVED",
-      "tick_age_seconds": 1.974,
+      "tick_age_seconds": 1.897,
       "timestamp_scope": "LAST_TRADE_ONLY"
     },
     {
-      "ask": "424.14",
+      "ask": "430.76",
       "asset": "BNB",
-      "bid": "423.96",
+      "bid": "430.5",
       "bid_ask_timestamp_verified": false,
-      "body_sha256": "81273276f87ba7183acae3e9950274c6e4283611953f11c80aa7c9985442d8b0",
-      "last_trade_at_utc": "2026-12-16T19:30:36.207554Z",
-      "last_trade_price": "424.32",
+      "body_sha256": "3a2bec7e2c5c3a00e1a0e4b8f20f2f4493ea9bd05990b9236cdb8df6c2164258",
+      "last_trade_at_utc": "2026-12-17T00:59:51.081219Z",
+      "last_trade_price": "430.86",
       "mode": "PAPER",
-      "price": "424.32",
+      "price": "430.86",
       "product": "BNB-USD",
-      "quote_at_utc": "2026-12-16T19:30:36.207554Z",
+      "quote_at_utc": "2026-12-17T00:59:51.081219Z",
       "quote_currency": "USD",
-      "received_at_utc": "2026-12-16T19:31:07.538683Z",
+      "received_at_utc": "2026-12-17T01:00:04.380392Z",
       "source": "COINBASE_EXCHANGE",
       "source_url": "https://api.exchange.coinbase.com/products/BNB-USD/ticker",
       "status": "OBSERVED",
-      "tick_age_seconds": 31.331,
+      "tick_age_seconds": 13.299,
       "timestamp_scope": "LAST_TRADE_ONLY"
     }
   ],
@@ -131,7 +131,7 @@
       "access_status": "ACCESS VERIFIED",
       "asset": "BTC",
       "http_status": 200,
-      "last_attempt_at_utc": "2026-12-16T19:31:02.225783Z",
+      "last_attempt_at_utc": "2026-12-17T00:59:59.232905Z",
       "retry_after_seconds": 240,
       "status": "OBSERVED"
     },
@@ -139,7 +139,7 @@
       "access_status": "ACCESS VERIFIED",
       "asset": "ETH",
       "http_status": 200,
-      "last_attempt_at_utc": "2026-12-16T19:31:03.285872Z",
+      "last_attempt_at_utc": "2026-12-17T01:00:00.262897Z",
       "retry_after_seconds": 240,
       "status": "OBSERVED"
     },
@@ -147,7 +147,7 @@
       "access_status": "ACCESS VERIFIED",
       "asset": "SOL",
       "http_status": 200,
-      "last_attempt_at_utc": "2026-12-16T19:31:04.327403Z",
+      "last_attempt_at_utc": "2026-12-17T01:00:01.288619Z",
       "retry_after_seconds": 240,
       "status": "OBSERVED"
     },
@@ -155,7 +155,7 @@
       "access_status": "ACCESS VERIFIED",
       "asset": "DOGE",
       "http_status": 200,
-      "last_attempt_at_utc": "2026-12-16T19:31:05.396436Z",
+      "last_attempt_at_utc": "2026-12-17T01:00:02.312708Z",
       "retry_after_seconds": 240,
       "status": "OBSERVED"
     },
@@ -163,7 +163,7 @@
       "access_status": "ACCESS VERIFIED",
       "asset": "XRP",
       "http_status": 200,
-      "last_attempt_at_utc": "2026-12-16T19:31:06.448692Z",
+      "last_attempt_at_utc": "2026-12-17T01:00:03.351086Z",
       "retry_after_seconds": 240,
       "status": "OBSERVED"
     },
@@ -171,7 +171,7 @@
       "access_status": "ACCESS VERIFIED",
       "asset": "BNB",
       "http_status": 200,
-      "last_attempt_at_utc": "2026-12-16T19:31:07.538708Z",
+      "last_attempt_at_utc": "2026-12-17T01:00:04.380412Z",
       "retry_after_seconds": 240,
       "status": "OBSERVED"
     }
@@ -183,7 +183,7 @@
       "schema_version": "1.0",
       "system": "MONEY Ω",
       "mode": "PAPER",
-      "generated_at_utc": "2026-12-16T19:31:07.538762Z",
+      "generated_at_utc": "2026-12-17T01:00:04.380470Z",
       "strategies": [
         {
           "strategy_id": "MONEY_GAMBLER_PAPER_V1",
@@ -208,7 +208,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -234,7 +234,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -260,7 +260,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -286,7 +286,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -312,7 +312,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -338,7 +338,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -373,7 +373,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -399,7 +399,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -425,7 +425,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -451,7 +451,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -477,7 +477,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -503,7 +503,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -538,7 +538,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -564,7 +564,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -590,7 +590,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -616,7 +616,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -642,7 +642,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -668,7 +668,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -723,10 +723,10 @@
           "BNB"
         ],
         "timeframe": "5m",
-        "window_start_utc": "2026-12-16T19:30:00Z",
-        "window_end_utc": "2026-12-16T19:35:00Z"
+        "window_start_utc": "2026-12-17T01:00:00Z",
+        "window_end_utc": "2026-12-17T01:05:00Z"
       },
-      "input_sha256": "c6a78986c4d629df18dfd671f1b0c0d75ca0da76ad8c9cb0eba551cd78222837",
+      "input_sha256": "654730bcd012ccf2adf4ce45469b020cfbc44dc5a00e180a4ad0149184f7d1a2",
       "modelDisagreement": null,
       "modelDisagreementAssessment": "REQUIRES_SEPARATE_SCOPE_AND_METHODOLOGY_REVIEW",
       "timeframe": "5m"
@@ -735,7 +735,7 @@
       "schema_version": "1.0",
       "system": "MONEY Ω",
       "mode": "PAPER",
-      "generated_at_utc": "2026-12-16T19:31:07.538762Z",
+      "generated_at_utc": "2026-12-17T01:00:04.380470Z",
       "strategies": [
         {
           "strategy_id": "MONEY_GAMBLER_PAPER_V1",
@@ -760,7 +760,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -786,7 +786,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -812,7 +812,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -838,7 +838,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -864,7 +864,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -890,7 +890,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -925,7 +925,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -951,7 +951,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -977,7 +977,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1003,7 +1003,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1029,7 +1029,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1055,7 +1055,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1090,7 +1090,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1116,7 +1116,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1142,7 +1142,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1168,7 +1168,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1194,7 +1194,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1220,7 +1220,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1275,10 +1275,10 @@
           "BNB"
         ],
         "timeframe": "15m",
-        "window_start_utc": "2026-12-16T19:30:00Z",
-        "window_end_utc": "2026-12-16T19:45:00Z"
+        "window_start_utc": "2026-12-17T01:00:00Z",
+        "window_end_utc": "2026-12-17T01:15:00Z"
       },
-      "input_sha256": "b23c740b8ab9b530271a215322812ca01e6f95ae9ed38683a5d0edf5bf35b75b",
+      "input_sha256": "689fed96560cab1d77a8d72c0ec0e554a6098d99709987961604301c0fd662da",
       "modelDisagreement": null,
       "modelDisagreementAssessment": "REQUIRES_SEPARATE_SCOPE_AND_METHODOLOGY_REVIEW",
       "timeframe": "15m"
@@ -1287,7 +1287,7 @@
       "schema_version": "1.0",
       "system": "MONEY Ω",
       "mode": "PAPER",
-      "generated_at_utc": "2026-12-16T19:31:07.538762Z",
+      "generated_at_utc": "2026-12-17T01:00:04.380470Z",
       "strategies": [
         {
           "strategy_id": "MONEY_GAMBLER_PAPER_V1",
@@ -1312,7 +1312,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1338,7 +1338,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1364,7 +1364,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1390,7 +1390,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1416,7 +1416,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1442,7 +1442,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1477,7 +1477,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1503,7 +1503,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1529,7 +1529,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1555,7 +1555,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1581,7 +1581,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1607,7 +1607,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1642,7 +1642,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 0.00229792,
+                "published_spread_bps": 0.00225672,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1668,7 +1668,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.56233144,
+                "published_spread_bps": 0.07306924,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1694,7 +1694,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.85925444,
+                "published_spread_bps": 3.67782273,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1720,7 +1720,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.59981601,
+                "published_spread_bps": 6.7880982,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1746,7 +1746,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 1.3733434,
+                "published_spread_bps": 1.36379134,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1772,7 +1772,7 @@
                 "policy_metrics_stale_or_future"
               ],
               "research": {
-                "published_spread_bps": 4.24478245,
+                "published_spread_bps": 6.03766575,
                 "sourceTickVerified": false,
                 "direction": "UNDETERMINED",
                 "pspot_experimental": null
@@ -1827,10 +1827,10 @@
           "BNB"
         ],
         "timeframe": "1h",
-        "window_start_utc": "2026-12-16T19:00:00Z",
-        "window_end_utc": "2026-12-16T20:00:00Z"
+        "window_start_utc": "2026-12-17T01:00:00Z",
+        "window_end_utc": "2026-12-17T02:00:00Z"
       },
-      "input_sha256": "69e683e73b54ceac4b581ddccf42eaed36a379df6ad7f94817b2da55bbc12dca",
+      "input_sha256": "ff1147206c3713efcec6fcab0a8fbe69fe880461cf9f956f1306b93f70480a85",
       "modelDisagreement": null,
       "modelDisagreementAssessment": "REQUIRES_SEPARATE_SCOPE_AND_METHODOLOGY_REVIEW",
       "timeframe": "1h"
@@ -1841,7 +1841,7 @@
       "schema_version": "1.0",
       "mode": "PAPER",
       "timeframe": "5m",
-      "observed_at_utc": "2026-12-16T19:31:07.538762Z",
+      "observed_at_utc": "2026-12-17T01:00:04.380470Z",
       "assets": [
         {
           "asset": "BTC",
@@ -1852,11 +1852,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 43517.56,
-            "bid": 43517.56,
-            "ask": 43517.57,
-            "last_trade_at_utc": "2026-12-16T19:31:00.944783Z",
-            "received_at_utc": "2026-12-16T19:31:02.225759Z",
+            "last_trade_price": 44312.19,
+            "bid": 44312.19,
+            "ask": 44312.2,
+            "last_trade_at_utc": "2026-12-17T00:59:58.578409Z",
+            "received_at_utc": "2026-12-17T00:59:59.232884Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -1869,11 +1869,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 1343.97,
-            "bid": 1344.04,
-            "ask": 1344.25,
-            "last_trade_at_utc": "2026-12-16T19:31:01.744548Z",
-            "received_at_utc": "2026-12-16T19:31:03.285846Z",
+            "last_trade_price": 1368.52,
+            "bid": 1368.56,
+            "ask": 1368.57,
+            "last_trade_at_utc": "2026-12-17T00:59:59.763473Z",
+            "received_at_utc": "2026-12-17T01:00:00.262875Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -1886,11 +1886,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 53.81,
-            "bid": 53.78,
-            "ask": 53.79,
-            "last_trade_at_utc": "2026-12-16T19:31:02.089342Z",
-            "received_at_utc": "2026-12-16T19:31:04.327379Z",
+            "last_trade_price": 54.38,
+            "bid": 54.37,
+            "ask": 54.39,
+            "last_trade_at_utc": "2026-12-17T00:59:59.947783Z",
+            "received_at_utc": "2026-12-17T01:00:01.288580Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -1903,11 +1903,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 0.04348,
-            "bid": 0.04347,
-            "ask": 0.04349,
-            "last_trade_at_utc": "2026-12-16T19:30:46.883622Z",
-            "received_at_utc": "2026-12-16T19:31:05.396410Z",
+            "last_trade_price": 0.04418,
+            "bid": 0.04418,
+            "ask": 0.04421,
+            "last_trade_at_utc": "2026-12-17T00:59:57.125955Z",
+            "received_at_utc": "2026-12-17T01:00:02.312685Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -1920,11 +1920,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 0.7282,
-            "bid": 0.7281,
-            "ask": 0.7282,
-            "last_trade_at_utc": "2026-12-16T19:31:05.564876Z",
-            "received_at_utc": "2026-12-16T19:31:06.448667Z",
+            "last_trade_price": 0.7334,
+            "bid": 0.7332,
+            "ask": 0.7333,
+            "last_trade_at_utc": "2026-12-17T01:00:02.482984Z",
+            "received_at_utc": "2026-12-17T01:00:03.351068Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -1937,11 +1937,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 424.32,
-            "bid": 423.96,
-            "ask": 424.14,
-            "last_trade_at_utc": "2026-12-16T19:30:36.207554Z",
-            "received_at_utc": "2026-12-16T19:31:07.538683Z",
+            "last_trade_price": 430.86,
+            "bid": 430.5,
+            "ask": 430.76,
+            "last_trade_at_utc": "2026-12-17T00:59:51.081219Z",
+            "received_at_utc": "2026-12-17T01:00:04.380392Z",
             "bid_ask_timestamp_verified": false
           }
         }
@@ -1951,7 +1951,7 @@
       "schema_version": "1.0",
       "mode": "PAPER",
       "timeframe": "15m",
-      "observed_at_utc": "2026-12-16T19:31:07.538762Z",
+      "observed_at_utc": "2026-12-17T01:00:04.380470Z",
       "assets": [
         {
           "asset": "BTC",
@@ -1962,11 +1962,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 43517.56,
-            "bid": 43517.56,
-            "ask": 43517.57,
-            "last_trade_at_utc": "2026-12-16T19:31:00.944783Z",
-            "received_at_utc": "2026-12-16T19:31:02.225759Z",
+            "last_trade_price": 44312.19,
+            "bid": 44312.19,
+            "ask": 44312.2,
+            "last_trade_at_utc": "2026-12-17T00:59:58.578409Z",
+            "received_at_utc": "2026-12-17T00:59:59.232884Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -1979,11 +1979,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 1343.97,
-            "bid": 1344.04,
-            "ask": 1344.25,
-            "last_trade_at_utc": "2026-12-16T19:31:01.744548Z",
-            "received_at_utc": "2026-12-16T19:31:03.285846Z",
+            "last_trade_price": 1368.52,
+            "bid": 1368.56,
+            "ask": 1368.57,
+            "last_trade_at_utc": "2026-12-17T00:59:59.763473Z",
+            "received_at_utc": "2026-12-17T01:00:00.262875Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -1996,11 +1996,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 53.81,
-            "bid": 53.78,
-            "ask": 53.79,
-            "last_trade_at_utc": "2026-12-16T19:31:02.089342Z",
-            "received_at_utc": "2026-12-16T19:31:04.327379Z",
+            "last_trade_price": 54.38,
+            "bid": 54.37,
+            "ask": 54.39,
+            "last_trade_at_utc": "2026-12-17T00:59:59.947783Z",
+            "received_at_utc": "2026-12-17T01:00:01.288580Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2013,11 +2013,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 0.04348,
-            "bid": 0.04347,
-            "ask": 0.04349,
-            "last_trade_at_utc": "2026-12-16T19:30:46.883622Z",
-            "received_at_utc": "2026-12-16T19:31:05.396410Z",
+            "last_trade_price": 0.04418,
+            "bid": 0.04418,
+            "ask": 0.04421,
+            "last_trade_at_utc": "2026-12-17T00:59:57.125955Z",
+            "received_at_utc": "2026-12-17T01:00:02.312685Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2030,11 +2030,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 0.7282,
-            "bid": 0.7281,
-            "ask": 0.7282,
-            "last_trade_at_utc": "2026-12-16T19:31:05.564876Z",
-            "received_at_utc": "2026-12-16T19:31:06.448667Z",
+            "last_trade_price": 0.7334,
+            "bid": 0.7332,
+            "ask": 0.7333,
+            "last_trade_at_utc": "2026-12-17T01:00:02.482984Z",
+            "received_at_utc": "2026-12-17T01:00:03.351068Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2047,11 +2047,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 424.32,
-            "bid": 423.96,
-            "ask": 424.14,
-            "last_trade_at_utc": "2026-12-16T19:30:36.207554Z",
-            "received_at_utc": "2026-12-16T19:31:07.538683Z",
+            "last_trade_price": 430.86,
+            "bid": 430.5,
+            "ask": 430.76,
+            "last_trade_at_utc": "2026-12-17T00:59:51.081219Z",
+            "received_at_utc": "2026-12-17T01:00:04.380392Z",
             "bid_ask_timestamp_verified": false
           }
         }
@@ -2061,7 +2061,7 @@
       "schema_version": "1.0",
       "mode": "PAPER",
       "timeframe": "1h",
-      "observed_at_utc": "2026-12-16T19:31:07.538762Z",
+      "observed_at_utc": "2026-12-17T01:00:04.380470Z",
       "assets": [
         {
           "asset": "BTC",
@@ -2072,11 +2072,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 43517.56,
-            "bid": 43517.56,
-            "ask": 43517.57,
-            "last_trade_at_utc": "2026-12-16T19:31:00.944783Z",
-            "received_at_utc": "2026-12-16T19:31:02.225759Z",
+            "last_trade_price": 44312.19,
+            "bid": 44312.19,
+            "ask": 44312.2,
+            "last_trade_at_utc": "2026-12-17T00:59:58.578409Z",
+            "received_at_utc": "2026-12-17T00:59:59.232884Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2089,11 +2089,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 1343.97,
-            "bid": 1344.04,
-            "ask": 1344.25,
-            "last_trade_at_utc": "2026-12-16T19:31:01.744548Z",
-            "received_at_utc": "2026-12-16T19:31:03.285846Z",
+            "last_trade_price": 1368.52,
+            "bid": 1368.56,
+            "ask": 1368.57,
+            "last_trade_at_utc": "2026-12-17T00:59:59.763473Z",
+            "received_at_utc": "2026-12-17T01:00:00.262875Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2106,11 +2106,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 53.81,
-            "bid": 53.78,
-            "ask": 53.79,
-            "last_trade_at_utc": "2026-12-16T19:31:02.089342Z",
-            "received_at_utc": "2026-12-16T19:31:04.327379Z",
+            "last_trade_price": 54.38,
+            "bid": 54.37,
+            "ask": 54.39,
+            "last_trade_at_utc": "2026-12-17T00:59:59.947783Z",
+            "received_at_utc": "2026-12-17T01:00:01.288580Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2123,11 +2123,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 0.04348,
-            "bid": 0.04347,
-            "ask": 0.04349,
-            "last_trade_at_utc": "2026-12-16T19:30:46.883622Z",
-            "received_at_utc": "2026-12-16T19:31:05.396410Z",
+            "last_trade_price": 0.04418,
+            "bid": 0.04418,
+            "ask": 0.04421,
+            "last_trade_at_utc": "2026-12-17T00:59:57.125955Z",
+            "received_at_utc": "2026-12-17T01:00:02.312685Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2140,11 +2140,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 0.7282,
-            "bid": 0.7281,
-            "ask": 0.7282,
-            "last_trade_at_utc": "2026-12-16T19:31:05.564876Z",
-            "received_at_utc": "2026-12-16T19:31:06.448667Z",
+            "last_trade_price": 0.7334,
+            "bid": 0.7332,
+            "ask": 0.7333,
+            "last_trade_at_utc": "2026-12-17T01:00:02.482984Z",
+            "received_at_utc": "2026-12-17T01:00:03.351068Z",
             "bid_ask_timestamp_verified": false
           }
         },
@@ -2157,11 +2157,11 @@
             "source": "COINBASE_EXCHANGE",
             "quote_currency": "USD",
             "status": "OBSERVED",
-            "last_trade_price": 424.32,
-            "bid": 423.96,
-            "ask": 424.14,
-            "last_trade_at_utc": "2026-12-16T19:30:36.207554Z",
-            "received_at_utc": "2026-12-16T19:31:07.538683Z",
+            "last_trade_price": 430.86,
+            "bid": 430.5,
+            "ask": 430.76,
+            "last_trade_at_utc": "2026-12-17T00:59:51.081219Z",
+            "received_at_utc": "2026-12-17T01:00:04.380392Z",
             "bid_ask_timestamp_verified": false
           }
         }
@@ -2170,10 +2170,10 @@
   ],
   "risk_state": "HALT",
   "counts": {
-    "observations": 12,
+    "observations": 6,
     "sources": 6,
-    "records": 6,
-    "cycles": 2
+    "records": 3,
+    "cycles": 1
   },
   "audit_integrity": true,
   "paper_execution_enabled": false,
