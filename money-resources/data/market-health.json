@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "system": "MONEY Ω",
   "mode": "READ_ONLY",
-  "generated_at_utc": "2026-12-20T04:57:39.359512Z",
-  "status": "DEGRADED",
+  "generated_at_utc": "2026-12-20T12:12:31.045304Z",
+  "status": "OBSERVATION ONLY",
   "archive_scope": "BTC 5m only",
-  "archive_date": "2026-12-19",
+  "archive_date": "2026-12-20",
   "endpoints": {
     "health": {
       "http_status": 200,
@@ -22,16 +22,16 @@
       "http_status": 200,
       "access_status": "ACCESS VERIFIED",
       "method": "GET",
-      "byte_count": 30496,
-      "body_sha256": "16bf1292fd00768dad4e72ee29e792a5c7c2025dbdea1e23d1c52238465792ea",
+      "byte_count": 30371,
+      "body_sha256": "e259aa353a8844e322aa98bb562c3c87645f806b3e02e36f0f3fdccdc11b4be2",
       "inspection": {
         "scope": "SIX_ASSETS_5m_SNAPSHOT",
         "state": "FRESH",
-        "as_of_utc": "2026-12-20T04:57:36.436000Z",
-        "expires_at_utc": "2026-12-20T04:58:21.436000Z",
-        "window_start_utc": "2026-12-20T04:55:00Z",
-        "window_end_utc": "2026-12-20T05:00:00Z",
-        "snapshot_age_seconds": 2.923,
+        "as_of_utc": "2026-12-20T12:12:29.190000Z",
+        "expires_at_utc": "2026-12-20T12:13:14.190000Z",
+        "window_start_utc": "2026-12-20T12:10:00Z",
+        "window_end_utc": "2026-12-20T12:15:00Z",
+        "snapshot_age_seconds": 1.855,
         "paper_flags_verified": true,
         "venue_readings": 18,
         "source_tick_count": 0,
@@ -46,34 +46,26 @@
       "http_status": 200,
       "access_status": "ACCESS VERIFIED",
       "method": "GET",
-      "byte_count": 642545,
-      "body_sha256": "dc89404c1d4d2e21785e85dc8495671db139466e3859d721193e72bd4b1dad24",
+      "byte_count": 252341,
+      "body_sha256": "03e55adb4cbcdebf440b65f573cd1737b7964ac1ccec81185e216a8670e522c4",
       "inspection": {
         "scope": "BTC_5m_ARCHIVE_ONLY",
         "timezone": "America/Mexico_City",
         "utc_offset_minutes": -360,
-        "date": "2026-12-19",
-        "state": "DEGRADED",
-        "as_of_utc": "2026-12-20T04:57:38.940000Z",
-        "as_of_age_seconds": 0.419,
+        "date": "2026-12-20",
+        "state": "VERIFIED",
+        "as_of_utc": "2026-12-20T12:12:30.987000Z",
+        "as_of_age_seconds": 0.058,
         "freshness": "FRESH",
-        "captured_count": 209,
-        "missing_past_count": 67,
-        "future_count": 12,
+        "captured_count": 75,
+        "missing_past_count": 0,
+        "future_count": 213,
         "pending_current_count": 0,
         "invalid_capture_count": 0,
         "paper_flags_verified": true,
-        "gap_group_count": 1,
-        "gaps": [
-          {
-            "start_utc": "2026-12-19T18:30:00Z",
-            "end_utc_exclusive": "2026-12-20T00:05:00Z",
-            "window_count": 67
-          }
-        ],
-        "issues": [
-          "archive_gaps"
-        ]
+        "gap_group_count": 0,
+        "gaps": [],
+        "issues": []
       }
     }
   },
