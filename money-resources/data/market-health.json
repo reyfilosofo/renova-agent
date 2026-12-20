@@ -2,36 +2,78 @@
   "schema_version": "1.0",
   "system": "MONEY Ω",
   "mode": "READ_ONLY",
-  "generated_at_utc": "2026-12-19T21:16:01.697483Z",
+  "generated_at_utc": "2026-12-20T04:57:39.359512Z",
   "status": "DEGRADED",
   "archive_scope": "BTC 5m only",
   "archive_date": "2026-12-19",
   "endpoints": {
     "health": {
-      "http_status": 402,
-      "access_status": "ACCESS UNAVAILABLE",
+      "http_status": 200,
+      "access_status": "ACCESS VERIFIED",
       "method": "GET",
-      "error_code": "http_unavailable",
+      "byte_count": 149,
+      "body_sha256": "c8928c74ddf2bfcc9e163b92dd91aed5a830bdcc5325e73d4e9d169219a9798a",
       "inspection": {
-        "state": "UNAVAILABLE"
+        "state": "VERIFIED",
+        "cron_status": "NOT CHECKED"
       }
     },
     "snapshot": {
-      "http_status": 402,
-      "access_status": "ACCESS UNAVAILABLE",
+      "http_status": 200,
+      "access_status": "ACCESS VERIFIED",
       "method": "GET",
-      "error_code": "http_unavailable",
+      "byte_count": 30496,
+      "body_sha256": "16bf1292fd00768dad4e72ee29e792a5c7c2025dbdea1e23d1c52238465792ea",
       "inspection": {
-        "state": "UNAVAILABLE"
+        "scope": "SIX_ASSETS_5m_SNAPSHOT",
+        "state": "FRESH",
+        "as_of_utc": "2026-12-20T04:57:36.436000Z",
+        "expires_at_utc": "2026-12-20T04:58:21.436000Z",
+        "window_start_utc": "2026-12-20T04:55:00Z",
+        "window_end_utc": "2026-12-20T05:00:00Z",
+        "snapshot_age_seconds": 2.923,
+        "paper_flags_verified": true,
+        "venue_readings": 18,
+        "source_tick_count": 0,
+        "fresh_source_tick_count": 0,
+        "reported_live_count": 0,
+        "unverified_live_claim_count": 0,
+        "published_without_tick_count": 3,
+        "issues": []
       }
     },
     "archive": {
-      "http_status": 402,
-      "access_status": "ACCESS UNAVAILABLE",
+      "http_status": 200,
+      "access_status": "ACCESS VERIFIED",
       "method": "GET",
-      "error_code": "http_unavailable",
+      "byte_count": 642545,
+      "body_sha256": "dc89404c1d4d2e21785e85dc8495671db139466e3859d721193e72bd4b1dad24",
       "inspection": {
-        "state": "UNAVAILABLE"
+        "scope": "BTC_5m_ARCHIVE_ONLY",
+        "timezone": "America/Mexico_City",
+        "utc_offset_minutes": -360,
+        "date": "2026-12-19",
+        "state": "DEGRADED",
+        "as_of_utc": "2026-12-20T04:57:38.940000Z",
+        "as_of_age_seconds": 0.419,
+        "freshness": "FRESH",
+        "captured_count": 209,
+        "missing_past_count": 67,
+        "future_count": 12,
+        "pending_current_count": 0,
+        "invalid_capture_count": 0,
+        "paper_flags_verified": true,
+        "gap_group_count": 1,
+        "gaps": [
+          {
+            "start_utc": "2026-12-19T18:30:00Z",
+            "end_utc_exclusive": "2026-12-20T00:05:00Z",
+            "window_count": 67
+          }
+        ],
+        "issues": [
+          "archive_gaps"
+        ]
       }
     }
   },
